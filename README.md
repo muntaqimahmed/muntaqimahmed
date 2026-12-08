@@ -1,10 +1,9 @@
-Hi there! I am Muntaqim Ahmed, a PhD student interested in Multimodal Machine Learning, Medical Imaging, LLMs/VLMs, Generative AI, and Time-Series.
+Hi there! I am Muntaqim Ahmed, a Ph.D. student in Computer Science at the University of Massachusetts Lowell, advised by Dr. Ruizhe Ma.
 
-My research centers on developing models that reason jointly over multiple modalities — including medical images, clinical text, and physiological time-series signals — with applications in healthcare. I am particularly interested in how multimodal architectures can be designed to improve performance, robustness, and fairness across diverse and clinically meaningful data sources.
+My research interests include Medical AI, with a particular focus on Medical Time Series Analysis and Multimodal Machine Learning. I am interested in developing machine learning and deep learning methods to capture complex temporal patterns in medical data and integrate complementary information across diverse clinical modalities to learn comprehensive patient representations.
 
-For those who may be new to this area, multimodal machine learning studies how to integrate information from different data types.
+My broader research goal is to develop robust, interpretable, and generalizable AI systems that support clinical decision-making, improve diagnostic accuracy, and contribute to the development of innovative medical technologies.
 
-To gain a foundational understanding of multimodal ML, I highly recommend the survey:
-“A Comprehensive Survey of Multimodal Machine Learning” — https://arxiv.org/pdf/1705.09406 
+I am broadly interested in the intersection of AI, healthcare, and clinical data science, and welcome opportunities for collaboration within and across these areas.
 
-📫 You can reach me at muntaqimahmed@gmail.com
+📫 You can reach me at muntaqimahmed@gmail.com.
